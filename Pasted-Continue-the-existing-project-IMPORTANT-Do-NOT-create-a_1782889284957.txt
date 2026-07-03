@@ -1,0 +1,173 @@
+Continue the existing project.
+
+IMPORTANT:
+- Do NOT create a new project.
+- Do NOT replace or redesign the existing UI.
+- Keep all existing code.
+- Keep the same folder structure.
+- Keep using React + TypeScript + Vite + Tailwind CSS.
+- Continue using LocalStorage only.
+- Do NOT use Firebase, Supabase, or any backend.
+
+====================================
+PHASE 2
+====================================
+
+Implement these modules:
+
+1. MENU MANAGEMENT
+
+Create a complete menu management page.
+
+Features:
+- View all menu items
+- Add new menu
+- Edit menu
+- Delete menu
+- Search menu
+- Enable / Disable menu
+- Upload menu image
+- Store everything in LocalStorage
+
+Default menus:
+
+Ketan Susu Original - 8000
+
+Ketan Srundeng - 8000
+
+Ketan Susu Milo - 9000
+
+Ketan Susu Srundeng - 10000
+
+Ketan Susu Keju - 10000
+
+Ketan Susu Keju Srundeng - 15000
+
+Ketan Susu Keju Milo - 15000
+
+====================================
+
+2. INVENTORY
+
+Create inventory management.
+
+Items:
+
+Sticky Rice
+
+Condensed Milk
+
+Cheese
+
+Milo
+
+Serundeng
+
+Butter
+
+Cup
+
+Spoon
+
+Sticker
+
+Tissue
+
+Features:
+
+Current Stock
+
+Add Stock
+
+Reduce Stock
+
+Stock History
+
+Low Stock Warning
+
+Search
+
+Edit
+
+Delete
+
+Store all data using LocalStorage.
+
+====================================
+
+3. RECIPE SYSTEM
+
+Each menu should have ingredients.
+
+Example
+
+Ketan Susu Original
+
+- Sticky Rice
+- Condensed Milk
+
+Ketan Susu Keju
+
+- Sticky Rice
+- Condensed Milk
+- Cheese
+
+Ketan Susu Milo
+
+- Sticky Rice
+- Condensed Milk
+- Milo
+
+Allow editing recipes.
+
+====================================
+
+4. AUTO STOCK
+
+After a transaction is completed,
+
+Automatically reduce inventory according to the recipe.
+
+====================================
+
+5. DASHBOARD UPDATE
+
+Dashboard must display
+
+Remaining Cup Stock
+
+Low Stock Alert
+
+Today's Best Seller
+
+====================================
+
+6. NAVIGATION
+
+Menu button opens Menu Management.
+
+Inventory button opens Inventory.
+
+Everything must use the existing navigation.
+
+====================================
+
+7. SETTINGS
+
+Add:
+
+Business Logo
+
+Business Name
+
+Daily Cup Target
+
+Save everything in LocalStorage.
+
+====================================
+
+Make sure everything compiles successfully.
+
+Do not change any existing functionality.
+
+Only extend the project.

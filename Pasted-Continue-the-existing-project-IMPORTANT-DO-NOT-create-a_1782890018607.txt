@@ -1,0 +1,275 @@
+Continue the existing project.
+
+IMPORTANT:
+- DO NOT create a new project.
+- DO NOT modify the existing UI design.
+- DO NOT remove existing functionality.
+- Keep React + TypeScript + Vite + Tailwind CSS.
+- Continue using LocalStorage only.
+- No Firebase.
+- No Supabase.
+- No backend.
+
+========================================
+PHASE 3
+========================================
+
+Implement the following modules.
+
+========================================
+1. EXPENSE MANAGEMENT
+========================================
+
+Create a complete expense page.
+
+Categories:
+
+- Ingredients
+- Sticky Rice
+- Condensed Milk
+- Cheese
+- Milo
+- Serundeng
+- Butter
+- Cup
+- Spoon
+- Sticker
+- Tissue
+- Gas
+- Charcoal
+- Transportation
+- Other
+
+Features
+
+Add Expense
+
+Edit Expense
+
+Delete Expense
+
+Expense History
+
+Filter by Date
+
+Search
+
+Expense Total
+
+Store everything in LocalStorage.
+
+========================================
+2. SALES REPORT
+========================================
+
+Create report page.
+
+Show
+
+Daily Report
+
+Weekly Report
+
+Monthly Report
+
+Display
+
+Revenue
+
+Expense
+
+Estimated Profit
+
+Total Cups Sold
+
+Transactions
+
+Average Transaction
+
+Best Selling Menu
+
+Least Selling Menu
+
+Payment Summary
+
+Cash
+
+QRIS
+
+Transfer
+
+========================================
+3. SHIFT REPORT
+========================================
+
+Separate reports by shift.
+
+Morning
+
+06:00 - 09:00
+
+Evening
+
+16:00 - 23:00
+
+Show
+
+Revenue
+
+Transactions
+
+Cup Sold
+
+Best Seller
+
+========================================
+4. TRANSACTION HISTORY
+========================================
+
+Create history page.
+
+Features
+
+Search
+
+Filter
+
+Date
+
+Payment
+
+Shift
+
+View Detail
+
+Delete Transaction
+
+Restore Deleted Transaction
+
+========================================
+5. DASHBOARD IMPROVEMENT
+========================================
+
+Display
+
+Today's Revenue
+
+Today's Expense
+
+Estimated Profit
+
+Today's Transactions
+
+Today's Cups Sold
+
+Cup Target Progress
+
+Remaining Cups
+
+Best Selling Menu
+
+Current Shift
+
+Low Stock Warning
+
+========================================
+6. BUSINESS ANALYTICS
+========================================
+
+Create analytics cards.
+
+Show
+
+Top 5 Best Selling Menus
+
+Least Selling Menus
+
+Revenue Trend
+
+Cup Sales Trend
+
+Payment Distribution
+
+========================================
+7. SETTINGS
+========================================
+
+Add
+
+Business Logo
+
+Business Name
+
+Owner Name
+
+Phone Number
+
+Business Address
+
+Daily Cup Target
+
+Morning Shift Time
+
+Evening Shift Time
+
+PIN
+
+Save using LocalStorage.
+
+========================================
+8. BACKUP & RESTORE
+========================================
+
+Create Backup page.
+
+Features
+
+Export all LocalStorage data into JSON.
+
+Import JSON backup.
+
+Reset All Data
+
+Confirmation Dialog
+
+========================================
+9. USER EXPERIENCE
+========================================
+
+Loading Animation
+
+Success Dialog
+
+Delete Confirmation
+
+Empty State
+
+Error State
+
+Toast Notification
+
+========================================
+10. PERFORMANCE
+========================================
+
+Optimize rendering.
+
+Use reusable components.
+
+Lazy load pages.
+
+Use TypeScript interfaces.
+
+Keep clean architecture.
+
+========================================
+FINAL REQUIREMENT
+========================================
+
+The application should now be a complete offline POS system for "Kasir Ketan Susu Amanda".
+
+Everything must continue working from previous phases.
+
+Do not break any existing features.
+
+Generate production-ready clean code.
