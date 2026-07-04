@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Kasir Ketan Susu Amanda"
+version = "1.0.0"
+id = "artifacts/kasir-ketan"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23262
+
+[services.development]
+run = "pnpm --filter @workspace/kasir-ketan run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/kasir-ketan", "run", "build" ]
+publicDir = "artifacts/kasir-ketan/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23262"
+BASE_PATH = "/"

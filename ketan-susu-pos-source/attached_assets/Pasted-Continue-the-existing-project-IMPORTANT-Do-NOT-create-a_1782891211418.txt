@@ -1,0 +1,332 @@
+Continue the existing project.
+
+IMPORTANT
+
+- Do NOT create a new project.
+- Do NOT change the existing architecture.
+- Do NOT remove existing functionality.
+- Keep React + TypeScript + Vite + Tailwind CSS.
+- Keep LocalStorage as the only database.
+- No Firebase.
+- No Supabase.
+- No backend.
+
+This is the FINAL RELEASE.
+
+========================================
+FINAL VERSION
+========================================
+
+Polish the entire application.
+
+Fix all bugs.
+
+Improve UI and UX.
+
+Optimize performance.
+
+========================================
+HOME DASHBOARD
+========================================
+
+Create a beautiful dashboard.
+
+Display:
+
+Business Logo
+
+Business Name
+
+Current Date
+
+Current Time
+
+Current Shift
+
+Today's Revenue
+
+Today's Profit
+
+Today's Expenses
+
+Today's Transactions
+
+Today's Cups Sold
+
+Remaining Cups
+
+Cup Target Progress
+
+Low Stock Alert
+
+Top Selling Menu
+
+Quick Action Buttons
+
+========================================
+ADVANCED CASHIER
+========================================
+
+Improve cashier page.
+
+Features:
+
+Search menu
+
+Favorite menu
+
+Recent orders
+
+Clear cart
+
+Order note
+
+Manual discount
+
+Automatic total
+
+Payment summary
+
+Cash
+
+QRIS
+
+Transfer
+
+Change calculation
+
+Success dialog after payment
+
+========================================
+DIGITAL RECEIPT
+========================================
+
+Generate receipt after payment.
+
+Receipt contains:
+
+Business Name
+
+Order Number
+
+Date
+
+Time
+
+Shift
+
+Items
+
+Qty
+
+Subtotal
+
+Payment Method
+
+Grand Total
+
+Thank You Message
+
+Allow:
+
+Share Receipt
+
+Download Receipt
+
+Print Support (future ready)
+
+========================================
+REPORTS
+========================================
+
+Professional reports.
+
+Daily
+
+Weekly
+
+Monthly
+
+Yearly
+
+Show:
+
+Revenue
+
+Expense
+
+Profit
+
+Transactions
+
+Cup Sold
+
+Best Seller
+
+Least Seller
+
+Average Sale
+
+Charts
+
+Bar Chart
+
+Line Chart
+
+Pie Chart
+
+========================================
+BUSINESS ANALYTICS
+========================================
+
+Create Analytics page.
+
+Display:
+
+Revenue Trend
+
+Profit Trend
+
+Cup Sales Trend
+
+Top Selling Menu
+
+Inventory Usage
+
+Most Used Ingredient
+
+Payment Method Statistics
+
+========================================
+EXPORT
+========================================
+
+Allow export as:
+
+JSON
+
+CSV
+
+========================================
+SETTINGS
+========================================
+
+Business Logo
+
+Business Name
+
+Owner Name
+
+Phone
+
+Address
+
+Daily Cup Target
+
+PIN
+
+Theme
+
+Backup
+
+Restore
+
+Reset
+
+========================================
+THEMES
+========================================
+
+Create two themes.
+
+Dark Theme
+
+Light Theme
+
+========================================
+PWA
+========================================
+
+Complete PWA.
+
+Installable.
+
+Splash Screen.
+
+App Icon.
+
+Offline Ready.
+
+Fast Loading.
+
+========================================
+ANIMATIONS
+========================================
+
+Smooth transitions.
+
+Modern cards.
+
+Floating Action Button.
+
+Loading Spinner.
+
+Skeleton Loading.
+
+Toast Notifications.
+
+========================================
+CODE QUALITY
+========================================
+
+Refactor duplicated code.
+
+Improve folder structure.
+
+Improve TypeScript types.
+
+Reusable hooks.
+
+Reusable utilities.
+
+Reusable components.
+
+========================================
+FINAL CHECKLIST
+========================================
+
+✔ Login works
+
+✔ Dashboard works
+
+✔ Cashier works
+
+✔ Menu Management works
+
+✔ Inventory works
+
+✔ Recipe system works
+
+✔ Auto stock deduction works
+
+✔ Expenses work
+
+✔ Reports work
+
+✔ History works
+
+✔ Backup works
+
+✔ Restore works
+
+✔ Settings work
+
+✔ Offline works
+
+✔ Mobile responsive
+
+✔ Installable PWA
+
+✔ Production Ready
+
+Generate clean, maintainable, production-ready code suitable for a real food and beverage POS application.
